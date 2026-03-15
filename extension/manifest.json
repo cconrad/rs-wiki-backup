@@ -1,0 +1,32 @@
+{
+    "manifest_version": 3,
+    "name": "RS Wiki Backup",
+    "version": "1.0.0",
+    "description": "Backup and restore runescape.wiki settings to/from files or Google Drive.",
+    "action": {
+        "default_title": "RS Wiki Backup",
+        "default_popup": "popup.html"
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
+    "permissions": [
+        "downloads",
+        "identity",
+        "scripting",
+        "storage",
+        "tabs"
+    ],
+    "host_permissions": [
+        "https://runescape.wiki/*",
+        "https://www.googleapis.com/*",
+        "https://oauth2.googleapis.com/*"
+    ],
+    "icons": {
+        "16": "assets/icon16.png",
+        "32": "assets/icon32.png",
+        "48": "assets/icon48.png",
+        "128": "assets/icon128.png"
+    },
+    "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvhxLf7m4KTGQUCIND5/wHbhEhKRlD+PlYXGmnYTXgJ4fhnWD4sX/Pyi8xIKhGrilb1UromOgGCqWJxyDgnCRuWGAf5sqBlbjQZDjNRqsMnGKQxkcLQEdgntxNo8hT7N4hG2J4C8dOO9j+0+6DUgz8hMGwJjvanUrMFVQl3Z2bpPk5uab4Ll0DmZSJ69BC88rkoYareGasuUXlETgjUAXDmdCrojSS1zgiv7N/J0eOKNtlrbONI6naOGiOJht6RBkeDzWQtPHcdiQi33F0w/q9wipt8P8+4HhYl13itVnSug+JWtkySeJzqAUwHZV/j7DtVFdZc4QzCvU3TWFXPcrEQIDAQAB"
+}

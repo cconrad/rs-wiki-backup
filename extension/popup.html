@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RS Wiki Backup</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero">
+        <img class="hero__icon" src="assets/icon128.png" alt="">
+        <div>
+          <p class="eyebrow">RS Wiki</p>
+          <h1>Backup Chest</h1>
+          <p class="hero__text">Backup and restore your RuneScape Wiki settings, e.g. when changing devices.</p>
+        </div>
+      </header>
+
+      <section class="card">
+        <div class="card__row">
+          <div>
+            <h2>Wiki status</h2>
+            <p class="muted">Backup and restore actions require an open wiki tab.</p>
+          </div>
+          <button id="wiki-status" class="status-pill status-pill--button" type="button">Checking</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-heading">
+          <div>
+            <h2>Local backup</h2>
+            <p class="muted">Export to disk or restore from a JSON backup file.</p>
+          </div>
+        </div>
+        <div class="button-grid">
+          <button id="export-file" class="action-button">Export to file</button>
+          <button id="import-file" class="action-button action-button--secondary">Restore from file</button>
+        </div>
+        <p id="restore-success" class="inline-success hidden" aria-live="polite">Restore successful</p>
+        <input id="file-input" type="file" accept="application/json">
+      </section>
+
+      <section class="card">
+        <div class="section-heading">
+          <div>
+            <h2>Google Drive</h2>
+            <p class="muted">The extension can only access its own folder, not your full drive.</p>
+          </div>
+          <span id="drive-status" class="status-pill">Checking</span>
+        </div>
+
+        <div class="button-grid">
+          <button id="drive-sign-in" class="action-button">Sign in</button>
+          <button id="drive-sign-out" class="action-button action-button--secondary">Sign out</button>
+          <button id="drive-upload" class="action-button">Backup to Drive</button>
+          <button id="drive-refresh" class="action-button action-button--secondary">Refresh backups</button>
+        </div>
+
+        <div class="drive-panel">
+          <label class="field-label" for="drive-files">Available backups</label>
+          <select id="drive-files" size="6"></select>
+        </div>
+
+        <div class="button-grid">
+          <button id="drive-restore" class="action-button">Restore selected</button>
+          <button id="drive-clean" class="action-button action-button--secondary">Delete all but newest 10</button>
+        </div>
+
+        <p id="drive-help" class="muted hidden"></p>
+      </section>
+
+      <section class="card status-card">
+        <h2>Activity</h2>
+        <p id="activity" class="activity">Ready.</p>
+      </section>
+    </main>
+
+    <script src="lib/common.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
