@@ -17,6 +17,6 @@ Google Drive usage is entirely optional. If you grant access to it, the extensio
 
 ## Installation
 
-1. Install the extension from the Google Chrome Web Store.
+1. [Install the extension](https://chromewebstore.google.com/detail/rs-wiki-backup/geofhhjkpefmakjomgclfcjmipnigfan?hl=en-GB) from the Google Chrome Web Store.
 2. Open the [RuneScape Wiki](https://runescape.wiki) before using the extension.
 3. Click the extension icon and select to backup or restore a file. Optionally, enable Google Drive integration.
